@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ContextSniper",
+  "version": "2.0",
+  "description": "一键提取网页内容，自定义提示词，并发送至各大 AI 平台 (Gemini/ChatGPT/Claude)。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "提取页面并发送至 AI",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

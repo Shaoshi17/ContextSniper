@@ -7,6 +7,7 @@
   [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white)](https://chrome.google.com/webstore)
   [![Edge Extension](https://img.shields.io/badge/Edge-Extension-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons)
 </div>
+<img width="572" height="592" alt="image" src="https://github.com/user-attachments/assets/90f1b47b-0998-4218-8722-612f191fa942" />
 
 ---
 
@@ -31,7 +32,7 @@
 1. **下载源码**：
    通过 Git Clone 或直接下载 ZIP 包并解压：
    ```bash
-   git clone https://github.com/yourusername/ai-pentest-assistant.git
+   git clone https://github.com/Shaoshi17/ContextSniper.git
    ```
 2. **打开扩展程序管理页面**：
    - Chrome: 在地址栏输入 `chrome://extensions/`
